@@ -1,0 +1,56 @@
+{
+  "name": "vanchisto/php-testing",
+  "description": "Vanchisto PHP Testing",
+  "keywords": [
+    "vanchisto",
+    "testing",
+    "phpstan",
+    "static analysis",
+    "phpunit",
+    "mockery"
+  ],
+  "type": "library",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "Ivan Chistyakov",
+      "email": "vanchisto@gmail.com"
+    }
+  ],
+  "autoload": {
+    "psr-4": {
+      "Vanchisto\\Testing\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Tests\\": "tests/"
+    }
+  },
+  "minimum-stability": "stable",
+  "require": {
+    "php": "^8.4",
+    "ext-xdebug": "*",
+    "mockery/mockery": "^1.6.15",
+    "phpstan/phpstan": "^2.4.1",
+    "phpstan/phpstan-mockery": "^2.0.1",
+    "phpstan/phpstan-phpunit": "^2.1.11",
+    "phpunit/phpunit": "^13.5.5"
+  },
+  "require-dev": {
+    "roave/security-advisories": "dev-latest",
+    "vanchisto/php-coding-style": "^1.0.0"
+  },
+  "scripts": {
+    "test": [
+      "php-cs-fixer fix",
+      "phpcs -p",
+      "phpstan analyze",
+      "phpunit"
+    ]
+  },
+  "config": {
+    "sort-packages": true,
+    "optimize-autoloader": true
+  }
+}

@@ -1,0 +1,13 @@
+services:
+  tests:
+    build:
+      context: .
+      args:
+        - PHP_VERSION=8.4
+      dockerfile: test.Dockerfile
+  tests-php8-5:
+    build:
+      context: .
+      args:
+        - PHP_VERSION=8.5
+      dockerfile: test.Dockerfile
